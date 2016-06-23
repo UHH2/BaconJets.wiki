@@ -12,8 +12,7 @@
 |DATA        |   2.17/fb     | Fall15_25nsV1_DATA | AK4CHS | UHH2/BaconJets/datasets/JEC_76X/DATA_RunIID_Cert_246908-260627_v2_13TeV_PromptReco_Collisions15_25ns_JSON_Fall15_25nsV1.xml |
 |DATA        |   2.17/fb     | Fall15_25nsV1_DATA | AK4PFPUPPI | UHH2/BaconJets/datasets/JEC_76X/DATA_RunIID_Cert_246908-260627_v2_13TeV_PromptReco_Collisions15_25ns_JSON_Fall15_25nsV1_AK4PFPUPPI.xml |
 |DATA        |   2.17/fb     | Fall15_25nsV1_DATA | AK8PFCHS | UHH2/BaconJets/datasets/JEC_76X/DATA_RunIID_Cert_246908-260627_v2_13TeV_PromptReco_Collisions15_25ns_JSON_Fall15_25nsV1_AK8PFCHS.xml |
-|DATA        |   2.17/fb     | Fall15_25nsV1_DATA | AK8PFPUPPI | 
-UHH2/BaconJets/datasets/JEC_76X/DATA_RunIID_Cert_246908-260627_v2_13TeV_PromptReco_Collisions15_25ns_JSON_Fall15_25nsV1_AK8PFPUPPI.xml |
+|DATA        |   2.17/fb     | Fall15_25nsV1_DATA | AK8PFPUPPI | UHH2/BaconJets/datasets/JEC_76X/DATA_RunIID_Cert_246908-260627_v2_13TeV_PromptReco_Collisions15_25ns_JSON_Fall15_25nsV1_AK8PFPUPPI.xml |
 
 
 
