@@ -1,18 +1,18 @@
 ** Samples in JMEValidator format
 
-|Sample type      | Lumi [pb^{-1}]| JEC version | path |
-|----------------------+---------------+-------------+---------------------------------------------------------|
-|DATA        |   2.17/fb     | Fall15_25nsV1_DATA | /pnfs/desy.de/cms/tier2/store/user/akaravdi/JMEValidator_output/JMEValidatorTree_13TeV_DATA_RunIID_Cert_246908-260627_v2_13TeV_PromptReco_Collisions15_25ns_JSON_Fall15_25nsV1_DATA | 
-| MC, QCD_Pt-15to7000_TuneCUETHS1_Flat_13TeV_herwigpp_RunIIFall15MiniAODv1 | N/A | Fall15_25nsV1_MC | /pnfs/desy.de/cms/tier2/store/user/akaravdi/JMEValidator_output/JMEValidatorTree_QCD_Pt-15to7000_TuneCUETHS1_Flat_13TeV_herwigpp_RunIIFall15MiniAODv1_Fall15_25nsV1_MC | 
-| MC, QCD_Pt-15to7000_TuneCUETP8M1_Flat_13TeV_pythia8_RunIIFall15MiniAODv1 | N/A | Fall15_25nsV1_MC | /pnfs/desy.de/cms/tier2/store/user/akaravdi/JMEValidator_output/JMEValidatorTree_QCD_Pt-15to7000_TuneCUETP8M1_Flat_13TeV_pythia8_RunIIFall15MiniAODv1_Fall15_25nsV1_MC | 
+|Sample type      | Lumi [pb^{-1}]| JEC version | L2L3Res? | path |
+|----------------------+---------------+---------+----+---------------------------------------------------------|
+|DATA        |   2.17/fb     | Fall15_25nsV1_DATA | No | /pnfs/desy.de/cms/tier2/store/user/akaravdi/JMEValidator_output/JMEValidatorTree_13TeV_DATA_RunIID_Cert_246908-260627_v2_13TeV_PromptReco_Collisions15_25ns_JSON_Fall15_25nsV1_DATA | 
+| MC, QCD_Pt-15to7000_TuneCUETHS1_Flat_13TeV_herwigpp_RunIIFall15MiniAODv1 | N/A | Fall15_25nsV1_MC | No | /pnfs/desy.de/cms/tier2/store/user/akaravdi/JMEValidator_output/JMEValidatorTree_QCD_Pt-15to7000_TuneCUETHS1_Flat_13TeV_herwigpp_RunIIFall15MiniAODv1_Fall15_25nsV1_MC | 
+| MC, QCD_Pt-15to7000_TuneCUETP8M1_Flat_13TeV_pythia8_RunIIFall15MiniAODv1 | N/A | Fall15_25nsV1_MC | No | /pnfs/desy.de/cms/tier2/store/user/akaravdi/JMEValidator_output/JMEValidatorTree_QCD_Pt-15to7000_TuneCUETP8M1_Flat_13TeV_pythia8_RunIIFall15MiniAODv1_Fall15_25nsV1_MC | 
 
 ** Samples in UHH2 format
-|Sample type           | Lumi [pb^{-1}]| JEC version | Jet type | xml file |
+|Sample type           | Lumi [pb^{-1}]| JEC version | L2L3Res? | Jet type | xml file |
 |----------------------+---------------+-------------+----------+---------------------------------------------------|
-|DATA        |   2.17/fb     | Fall15_25nsV1_DATA | AK4CHS | UHH2/BaconJets/datasets/JEC_76X/DATA_RunIID_Cert_246908-260627_v2_13TeV_PromptReco_Collisions15_25ns_JSON_Fall15_25nsV1.xml |
-|DATA        |   2.17/fb     | Fall15_25nsV1_DATA | AK4PFPUPPI | UHH2/BaconJets/datasets/JEC_76X/DATA_RunIID_Cert_246908-260627_v2_13TeV_PromptReco_Collisions15_25ns_JSON_Fall15_25nsV1_AK4PFPUPPI.xml |
-|DATA        |   2.17/fb     | Fall15_25nsV1_DATA | AK8PFCHS | UHH2/BaconJets/datasets/JEC_76X/DATA_RunIID_Cert_246908-260627_v2_13TeV_PromptReco_Collisions15_25ns_JSON_Fall15_25nsV1_AK8PFCHS.xml |
-|DATA        |   2.17/fb     | Fall15_25nsV1_DATA | AK8PFPUPPI | UHH2/BaconJets/datasets/JEC_76X/DATA_RunIID_Cert_246908-260627_v2_13TeV_PromptReco_Collisions15_25ns_JSON_Fall15_25nsV1_AK8PFPUPPI.xml |
+|DATA        |   2.17/fb     | Fall15_25nsV1_DATA | No | AK4CHS | UHH2/BaconJets/datasets/JEC_76X/DATA_RunIID_Cert_246908-260627_v2_13TeV_PromptReco_Collisions15_25ns_JSON_Fall15_25nsV1.xml |
+|DATA        |   2.17/fb     | Fall15_25nsV1_DATA | No | AK4PFPUPPI | UHH2/BaconJets/datasets/JEC_76X/DATA_RunIID_Cert_246908-260627_v2_13TeV_PromptReco_Collisions15_25ns_JSON_Fall15_25nsV1_AK4PFPUPPI.xml |
+|DATA        |   2.17/fb     | Fall15_25nsV1_DATA | No | AK8PFCHS | UHH2/BaconJets/datasets/JEC_76X/DATA_RunIID_Cert_246908-260627_v2_13TeV_PromptReco_Collisions15_25ns_JSON_Fall15_25nsV1_AK8PFCHS.xml |
+|DATA        |   2.17/fb     | Fall15_25nsV1_DATA | No | AK8PFPUPPI | UHH2/BaconJets/datasets/JEC_76X/DATA_RunIID_Cert_246908-260627_v2_13TeV_PromptReco_Collisions15_25ns_JSON_Fall15_25nsV1_AK8PFPUPPI.xml |
 
 
 
