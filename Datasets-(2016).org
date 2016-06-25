@@ -6,3 +6,11 @@
 | DATA       | 3.99    | Spring16_25nsV4_DATA | No      | /pnfs/desy.de/cms/tier2/store/user/akaravdi/JMEValidator_output/JMEValidatorTree_13TeV_DATA_Run2016B_Cert_271036-275125_13TeV_PromptReco_Collisions16_JSON/ |
 | MC, QCD_Flat_13TeV_herwigpp_RunIISpring16MiniAODv1-PUSpring16_80X | N/A | Spring16_25nsV2_MC | No | /pnfs/desy.de/cms/tier2/store/user/akaravdi/JMEValidator_output/JMEValidatorTree_QCD_Flat_13TeV_herwigpp_RunIISpring16MiniAODv1-PUSpring16_80X_Spring16_25nsV2_MC |
 | MC,  QCD_Flat_13TeV_pythia8_RunIISpring16MiniAODv1-PUFlat0to50_magnetOn_80X| N/A | Spring16_25nsV2_MC | No | /pnfs/desy.de/cms/tier2/store/user/akaravdi/JMEValidator_output/JMEValidatorTree_QCD_Flat_13TeV_pythia8_RunIISpring16MiniAODv1-PUFlat0to50_magnetOn_80X_Spring16_25nsV2_MC |
+
+** Samples in UHH2 format
+|Sample type           | Lumi [pb^{-1}]| JEC version | L2L3Res? | Jet type | xml file |
+|----------------------+---------------+-------------+----------+---------------------------------------------------|
+| DATA            | 3.99          | Spring16_25nsV4_DATA | No | AK4CHS | /datasets/JEC_80X/DATA_Run2016B_Cert_271036-275125_13TeV_PromptReco_Collisions16_JSON_Spring15_25nsV4_AK4CHS.xml |
+| DATA            | 3.99          | Spring16_25nsV4_DATA | No | AK4PUPPI | /datasets/JEC_80X/DATA_Run2016B_Cert_271036-275125_13TeV_PromptReco_Collisions16_JSON_Spring15_25nsV4_AK4PUPPI.xml |
+| DATA            | 3.99          | Spring16_25nsV4_DATA | No | AK8CHS | /datasets/JEC_80X/DATA_Run2016B_Cert_271036-275125_13TeV_PromptReco_Collisions16_JSON_Spring15_25nsV4_AK8CHS.xml |
+| DATA            | 3.99          | Spring16_25nsV4_DATA | No | AK8PUPPI | /datasets/JEC_80X/DATA_Run2016B_Cert_271036-275125_13TeV_PromptReco_Collisions16_JSON_Spring15_25nsV4_AK8PUPPI.xml |
