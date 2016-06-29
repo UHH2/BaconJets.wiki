@@ -4,6 +4,7 @@
 |-----------------+---------------+-------------+----------+---------------------------------------------------|
 |DATA        |   2.6   | Spring16_25nsV2_DATA | For MET | /pnfs/desy.de/cms/tier2/store/user/akaravdi/JMEValidator_output/JMEValidatorTree_13TeV_DATA_Run2016B_Cert_271036-274443_13TeV_JSON | 
 | DATA       | 3.99    | Spring16_25nsV4_DATA | No      | /pnfs/desy.de/cms/tier2/store/user/akaravdi/JMEValidator_output/JMEValidatorTree_13TeV_DATA_Run2016B_Cert_271036-275125_13TeV_PromptReco_Collisions16_JSON/ |
+ DATA       | 3.99    | Spring16_25nsV5_DATA | Yes      | /pnfs/desy.de/cms/tier2/store/user/akaravdi/JMEValidator_output/JMEValidatorTree_13TeV_DATA_Run2016B_Cert_271036-275125_13TeV_PromptReco_Collisions16_JSON_Spring16_25nsV5_L2L3Res |
 | MC, QCD_Flat_13TeV_herwigpp_RunIISpring16MiniAODv1-PUSpring16_80X | N/A | Spring16_25nsV2_MC | No | /pnfs/desy.de/cms/tier2/store/user/akaravdi/JMEValidator_output/JMEValidatorTree_QCD_Flat_13TeV_herwigpp_RunIISpring16MiniAODv1-PUSpring16_80X_Spring16_25nsV2_MC |
 | MC,  QCD_Flat_13TeV_pythia8_RunIISpring16MiniAODv1-PUFlat0to50_magnetOn_80X| N/A | Spring16_25nsV2_MC | No | /pnfs/desy.de/cms/tier2/store/user/akaravdi/JMEValidator_output/JMEValidatorTree_QCD_Flat_13TeV_pythia8_RunIISpring16MiniAODv1-PUFlat0to50_magnetOn_80X_Spring16_25nsV2_MC |
 
